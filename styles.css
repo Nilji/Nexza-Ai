@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #0b0f15; color: #e6edf3; }
+.app { max-width: 900px; margin: 0 auto; height: 100dvh; display: grid; grid-template-rows: auto 1fr auto; gap: 12px; padding: 16px; }
+header { display: flex; align-items: baseline; justify-content: space-between; }
+header h1 { margin: 0; font-size: 18px; }
+header .lang { margin: 0; opacity: 0.7; font-size: 13px; }
+.chat { overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding: 8px; border: 1px solid #1f2630; border-radius: 8px; background: #0e131a; }
+.msg { padding: 10px 12px; border-radius: 8px; max-width: 85%; white-space: pre-wrap; line-height: 1.45; }
+.msg.user { align-self: flex-end; background: #1a4d8f; }
+.msg.assistant { align-self: flex-start; background: #16202b; border: 1px solid #223043; }
+.composer { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+.composer textarea { resize: none; width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #1f2630; background: #0e131a; color: #e6edf3; }
+.composer button { padding: 10px 16px; border-radius: 8px; border: 1px solid #1f2630; background: #1a4d8f; color: #fff; cursor: pointer; }
+.composer button:hover { background: #1f5ca9; }
